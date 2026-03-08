@@ -1,0 +1,203 @@
+[
+  {
+    "id": 15,
+    "category": "Customer Questions",
+    "title": "when did you start?",
+    "author": "Guest",
+    "createdAt": "March 7, 2026",
+    "status": "Open — Awaiting Response",
+    "question": "when did you start?",
+    "answer": null,
+    "tags": [
+      "Customer question"
+    ]
+  },
+  {
+    "id": 14,
+    "category": "Customer Questions",
+    "title": "where is my order coming from",
+    "author": "Guest",
+    "createdAt": "March 7, 2026",
+    "status": "Answered by Aria (AI Assistant)",
+    "question": "im ordering a new sneaker",
+    "answer": "All orders from SneakerCo ship from our warehouse located in Louisville, Kentucky. Our team of sneaker enthusiasts operates between Denver, Colorado, and this Louisville warehouse.\n\nEvery sneaker is inspected and ships from our Louisville warehouse within 24 hours of processing.",
+    "tags": [
+      "Customer question"
+    ]
+  },
+  {
+    "id": 13,
+    "category": "Customer Questions",
+    "title": "How long does it take to ship usually",
+    "author": "Guest",
+    "createdAt": "March 7, 2026",
+    "status": "Answered by Aria (AI Assistant)",
+    "question": "just wanted to know because im ordering",
+    "answer": "Orders are processed quickly at SneakerCo, typically within 24 hours of placement Monday through Friday. Orders placed on weekends are processed the following Monday.\n\nOnce processed, the shipping time depends on the method selected. For domestic orders, Standard Shipping takes 5–7 business days, Express Shipping takes 2–3 business days, and Overnight Shipping delivers the next business day if the order is placed before 12pm EST (weekend delivery is not available for overnight).\n\nFor international orders, International Standard shipping takes 10–14 business days, while International Express shipping takes 5–7 business days. You will receive an email with tracking information once your order ships, allowing you to monitor its progress.",
+    "tags": [
+      "Customer question"
+    ]
+  },
+  {
+    "id": 12,
+    "category": "Customer Questions",
+    "title": "what is the return policy",
+    "author": "Guest",
+    "createdAt": "March 7, 2026",
+    "status": "Answered by Aria (AI Assistant)",
+    "question": "i want to return my shoes",
+    "answer": "SneakerCo accepts returns within 30 days of delivery. To be eligible for a return, items must be unworn, in their original condition, and include the original box with all accessories and tags attached. We are unable to accept returns for worn items or items lacking their original packaging.\n\nTo initiate a return, please email returns@sneakerco.com with your order number and the reason for the return. We will provide a prepaid return label within 24 hours. Refunds are processed to the original payment method within 5–7 business days of us receiving the returned item. Please note that original shipping charges are non-refundable, unless the return is due to our error or a defective item.\n\nIt's important to be aware that items purchased during flash sales (50% off or more) are considered final sale and cannot be returned or exchanged. All other sale items, however, adhere to our standard return policy.",
+    "tags": [
+      "Customer question"
+    ]
+  },
+  {
+    "id": 11,
+    "category": "Customer Questions",
+    "title": "How long does it take to ship usually",
+    "author": "Guest",
+    "createdAt": "March 7, 2026",
+    "status": "Answered by Aria (AI Assistant)",
+    "question": "just wanted to know because im ordering",
+    "answer": "After your order is placed, it is processed within 24 hours from Monday to Friday, excluding public holidays. Orders placed on weekends are processed on the following Monday. Once processed, you will receive an email confirmation with tracking information.\n\nFor domestic orders, we offer several shipping options:\n*   **Standard Shipping:** Typically takes 5–7 business days for delivery.\n*   **Express Shipping:** Delivered within 2–3 business days.\n*   **Overnight Shipping:** Delivers the next business day if your order is placed before 12pm EST. Weekend delivery is not available for overnight shipping.\n\nFor international orders to over 50 countries, the shipping times are:\n*   **International Standard:** 10–14 business days.\n*   **International Express:** 5–7 business days. Please note that duties and taxes are the responsibility of the recipient for international shipments.",
+    "tags": [
+      "Customer question"
+    ]
+  },
+  {
+    "id": 10,
+    "category": "Customer Questions",
+    "title": "Payment & Red Jordan 1 Size 11 Inquiry",
+    "author": "guest@example.com",
+    "createdAt": "March 7, 2026",
+    "status": "Answered by Aria (AI Assistant)",
+    "question": "What payment methods do you accept? I want to buy the Red Jordan 1 Retro High. Also do you have it in size 11?",
+    "answer": "We accept a variety of payment methods including Visa, Mastercard, American Express, Discover, PayPal, Apple Pay, and Google Pay. All transactions are encrypted and secure to protect your payment information.\n\nThe Red Jordan 1 Retro High is currently in stock and is priced at $189. For sizing, please note that Nike and Jordan brand sneakers tend to run half a size large. While we can confirm the shoe is generally in stock, our knowledge base does not specify inventory by individual size. We recommend checking the product page on our website for current availability of size 11.",
+    "tags": [
+      "Customer question"
+    ]
+  },
+  {
+    "id": 9,
+    "category": "Customer Questions",
+    "title": "do you ship in india size 12s",
+    "author": "Guest",
+    "createdAt": "March 7, 2026",
+    "status": "Answered by Aria (AI Assistant)",
+    "question": "i need size 12",
+    "answer": "We ship to India! Currently, our international shipping to India is 10-14 business days and costs $24.99. Please note that duties and taxes are the responsibility of the recipient and vary by country. You can find more details about our international shipping policy here: [https://sneakerco.com/shipping](https://sneakerco.com/shipping).\n\n— Aria from SneakerCo",
+    "tags": [
+      "Customer question"
+    ]
+  },
+  {
+    "id": 8,
+    "category": "Customer Questions",
+    "title": "How long does shipping to Canada usually take?",
+    "author": "Guest",
+    "createdAt": "March 7, 2026",
+    "status": "Answered by Aria (AI Assistant)",
+    "question": "I live in Toronto and I am thinking about ordering the Grey Adidas Ultra Boost 23. How long will shipping to Canada take and are duties included in the price?",
+    "answer": "Hi there!\n\nWelcome to the SneakerCo community forum! I'm Aria, and I'm here to help answer any questions you might have about our sneakers, policies, or anything else SneakerCo-related.\n\nIt looks like you're ready to post a question, so please feel free to type out your specific query whenever you're ready. I'll be happy to assist!\n\n— Aria from SneakerCo",
+    "tags": [
+      "Customer question"
+    ]
+  },
+  {
+    "id": 7,
+    "category": "Customer Questions",
+    "title": "How long does shipping to Canada usually take?",
+    "author": "Guest",
+    "createdAt": "March 7, 2026",
+    "status": "Answered by Aria (AI Assistant)",
+    "question": "I live in Toronto and I am thinking about ordering the Grey Adidas Ultra Boost 23. How long will shipping to Canada take and are duties included in the price?",
+    "answer": "Shipping to Canada typically takes 10–14 business days for International Standard and 5–7 business days for International Express. Please note that duties and taxes are the responsibility of the recipient and are not included in our shipping fees. Import fees vary by country.\n\n— Aria from SneakerCo",
+    "tags": [
+      "Customer question"
+    ]
+  },
+  {
+    "id": 6,
+    "category": "Customer Questions",
+    "title": "Do you ship in India?",
+    "author": "Guest",
+    "createdAt": "March 7, 2026",
+    "status": "Answered by Aria (AI Assistant)",
+    "question": "I live in India and I am thinking about ordering the Grey Adidas Ultra Boost 23. How long will shipping to India take and are duties included in the price?",
+    "answer": "Yes, we ship to India! International Standard shipping to India takes 10–14 business days and costs $24.99. International Express shipping takes 5–7 business days and costs $44.99. Please note that duties and taxes are the responsibility of the recipient and vary by country – please check your local customs regulations before ordering.\n\n— Aria from SneakerCo",
+    "tags": [
+      "Customer question"
+    ]
+  },
+  {
+    "id": 5,
+    "category": "Customer Questions",
+    "title": "How do i order my size",
+    "author": "Guest",
+    "createdAt": "March 7, 2026",
+    "status": "Answered by Aria (AI Assistant)",
+    "question": "i need size 12s",
+    "answer": "To ensure we get you the perfect fit, please measure your foot and compare it to the brand’s official size chart. Nike and Jordan tend to run half a size large, New Balance runs true to size, Adidas runs small – size up half a size, and Vans and Converse run large – size down half a size. You can find these size charts on our website.\n\n— Aria from SneakerCo",
+    "tags": [
+      "Customer question"
+    ]
+  },
+  {
+    "id": 1,
+    "category": "Shipping & Delivery",
+    "title": "How long does shipping to Canada usually take?",
+    "author": "Jordan K.",
+    "createdAt": "March 7, 2026",
+    "status": "Answered by Aria (AI Assistant)",
+    "question": "I live in Toronto and I am thinking about ordering the Grey Adidas Ultra Boost 23. How long will shipping to Canada take and are duties included in the price?",
+    "answer": "Shipping to Canada typically takes 10–14 business days for International Standard and 5–7 business days for International Express. Please note that duties and taxes are the responsibility of the recipient and are not included in our shipping fees. Import fees vary by country.\n\n— Aria from SneakerCo",
+    "tags": [
+      "Canada",
+      "International",
+      "Ultra Boost"
+    ]
+  },
+  {
+    "id": 2,
+    "category": "Returns & Exchanges",
+    "title": "Can I return worn sneakers if they hurt my feet?",
+    "author": "Avery L.",
+    "createdAt": "March 3, 2026",
+    "status": "Answered by Aria (AI Assistant)",
+    "question": "If I wear my new sneakers outside for a day and find out they hurt my feet, can I still return them to SneakerCo?",
+    "answer": "We understand that finding the right fit is crucial! According to our Returns & Exchanges policy, we can only accept returns on items that are unworn, in original condition, and in the original box with all accessories and tags attached. Items that have been worn are unfortunately not eligible for return. However, if you experience discomfort, please contact our support team at support@sneakerco.com with photos and details about the issue. We’ll do our best to assist you.\n\n— Aria from SneakerCo",
+    "tags": [
+      "Returns",
+      "Worn items"
+    ]
+  },
+  {
+    "id": 3,
+    "category": "Sizing & Fit",
+    "title": "How do New Balance 550s fit compared to Air Force 1s?",
+    "author": "Samir P.",
+    "createdAt": "March 1, 2026",
+    "status": "Answered by Aria (AI Assistant)",
+    "question": "I usually wear a US 10 in Nike Air Force 1 Low. Should I buy the same size in the Green New Balance 550 or go up/down?",
+    "answer": "According to our product catalog, New Balance shoes generally run true to size. However, Nike and Jordan shoes often run half a size large. Given that you typically wear a US 10 in Air Force 1 Lows, we recommend ordering a US 9.5 or 10 in the Green New Balance 550 to ensure a comfortable fit.\n\n— Aria from SneakerCo",
+    "tags": [
+      "Sizing",
+      "New Balance 550",
+      "Air Force 1"
+    ]
+  },
+  {
+    "id": 4,
+    "category": "Discounts & Loyalty",
+    "title": "Can I stack the student discount with SPRING20?",
+    "author": "Mia R.",
+    "createdAt": "February 27, 2026",
+    "status": "Answered by Aria (AI Assistant)",
+    "question": "If I have a student discount code and also want to use SPRING20 on New Balance, can I stack both on the same order?",
+    "answer": "No, unfortunately, you cannot stack discount codes. Our terms state that discount codes cannot be combined. You can either use the student discount (10% off New Balance) or the SPRING20 code (20% off New Balance), but not both on the same order.\n\n— Aria from SneakerCo",
+    "tags": [
+      "Student discount",
+      "Promo codes"
+    ]
+  }
+]
